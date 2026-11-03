@@ -1,15 +1,57 @@
-# Documentation smb111
+# smb111 — documentation
 
-Documentation d'exploitation du SI. Pour obtenir un accès et comprendre le fonctionnement du dépôt, voir le [README du dépôt](https://github.com/Stuxxxx/smb111#readme).
+smb111 est un SI entièrement décrit en code : des playbooks Ansible, lancés depuis la
+machine d'administration `rasb`, installent et maintiennent toutes les machines. Le dépôt
+[Stuxxxx/smb111](https://github.com/Stuxxxx/smb111) contient le code ; ce wiki explique
+comment s'en servir.
+
+Choisis ton point de départ :
+
+| Je suis… | Commence par |
+|---|---|
+| nouvel administrateur, sans aucun accès | [Obtenir un accès](Obtenir-un-acces), puis [Premiers pas sur rasb](Premiers-pas-sur-rasb) |
+| administrateur, je veux comprendre le code | [Comprendre le dépôt](Comprendre-le-depot) |
+| administrateur, je modifie quelque chose | [Travailler au quotidien](Travailler-au-quotidien) |
+| je reconstruis le SI de zéro | [Première installation](Premiere-installation) |
+| je cherche une procédure précise | le tableau ci-dessous |
+
+## Démarrer
 
 | Page | Contenu |
 |---|---|
-| [Keycloak installation](Keycloak-installation) | installation de la VM `idp` (Keycloak, SSO) |
-| [Keycloak utilisation](Keycloak-utilisation) | utilisation de `idp` : accès, console, utilisateurs, dépannage |
-| [Reveil PVE](Reveil-PVE) | démarrer les hyperviseurs à distance (Wake-on-LAN) |
-| [Cluster Proxmox](Cluster-Proxmox) | cluster Proxmox `pve` + `pve2` (portable) : préparation, création, quorum |
-| [Relais mail](Relais-mail) | relais de messagerie sur `fw` : envoi des e-mails des VM |
-| [PKI](PKI) | PKI interne : création, émission des certificats, confiance sur les postes |
+| [Obtenir un accès](Obtenir-un-acces) | de zéro à la première connexion sur `rasb` : collaborateur GitHub, clé SSH, PR d'accès |
+| [Premiers pas sur rasb](Premiers-pas-sur-rasb) | clé GitHub sur `rasb`, ton propre clone, vérifications |
+| [Travailler au quotidien](Travailler-au-quotidien) | branches, simulation, application, PR, conflits, nommage |
+| [Comprendre le dépôt](Comprendre-le-depot) | Ansible expliqué avec les vrais fichiers du dépôt |
+
+## Installer
+
+| Page | Contenu |
+|---|---|
+| [Première installation](Premiere-installation) | l'ordre complet pour reconstruire le SI de zéro |
+| [Machine d'administration](Machine-d-administration) | installation de `rasb` (Raspberry Pi 5) |
+| [Hyperviseur Proxmox](Hyperviseur-Proxmox) | installation de `pve`, template cloud-init, création des VM |
+| [Cluster Proxmox](Cluster-Proxmox) | `pve` + `pve2` (portable) : préparation, création, quorum |
+| [PKI](PKI) | autorité de certification interne, émission des certificats |
+| [Keycloak installation](Keycloak-installation) | VM `idp` (Keycloak, SSO) |
+| [Relais mail](Relais-mail) | relais de messagerie sur `fw` |
+| [Supervision](Supervision) | VM `sup` : Prometheus, Loki, Alertmanager, Grafana |
+
+## Exploiter
+
+| Page | Contenu |
+|---|---|
+| [Mises à jour](Mises-a-jour) | correctifs quotidiens, maintenance du dimanche, contrôle quotidien |
+| [Notifications](Notifications) | tâches programmées sur `rasb` et e-mails aux admins |
 | [Sauvegarde](Sauvegarde) | sauvegarde et restauration de Keycloak |
-| [Notifications](Notifications) | tâches programmées sur `rasb` et notifications des admins par e-mail |
-| [Supervision](Supervision) | supervision : VM `sup` (Prometheus, Loki, Grafana), alertes par e-mail, mise en place |
+| [Keycloak utilisation](Keycloak-utilisation) | console, comptes, dépannage |
+| [Reveil PVE](Reveil-PVE) | démarrer les hyperviseurs à distance (Wake-on-LAN) |
+
+## Sécurité et droits
+
+| Page | Contenu |
+|---|---|
+| [Gestion des droits](Gestion-des-droits) | qui peut faire quoi, ajout, retrait et révocation d'un admin |
+| [Secrets et vault](Secrets-et-vault) | le coffre chiffré, sa clé, l'amorçage |
+| [Tunnel d'administration](Tunnel-d-administration) | wg0 et wg1 : VPN des admins, bastion, ajout d'un poste |
+| [Convergence automatique](Convergence-automatique) | `ansible-pull` : le dépôt réappliqué tout seul |
