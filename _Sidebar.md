@@ -6,6 +6,17 @@
 - [Travailler au quotidien](Travailler-au-quotidien)
 - [Comprendre le dépôt](Comprendre-le-depot)
 
+**Les playbooks**
+- [Vue d'ensemble et commandes](Playbooks)
+- [site.yml](Playbook-site)
+- [admins.yml](Playbook-admins)
+- [provision.yml](Playbook-provision)
+- [pki-init.yml](Playbook-pki-init)
+- [sauvegarde.yml](Playbook-sauvegarde)
+- [restauration.yml](Playbook-restauration)
+- [maintenance.yml](Playbook-maintenance)
+- [check.yml](Playbook-check)
+
 **Installer**
 - [Première installation](Premiere-installation)
 - [Machine d'administration](Machine-d-administration)
