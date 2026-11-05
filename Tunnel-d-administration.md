@@ -27,24 +27,10 @@ du poste n'est jamais manipulée : elle reste sur sa machine. Ensuite : PR, fusi
 
 ## Joindre les machines depuis son poste
 
-SSH n'est **pas** relayé entre pairs : on rebondit par `rasb` avec `ProxyJump`, en utilisant
-toujours l'adresse du tunnel.
-
-```
-Host rasb
-    HostName 10.99.0.1
-    User <prenom>
-
-Host pve
-    HostName 10.99.0.100
-    User <prenom>
-    ProxyJump rasb
-
-Host idp
-    HostName 10.10.0.5
-    User <prenom>
-    ProxyJump rasb
-```
+SSH n'est **pas** relayé entre pairs : on rebondit par `rasb` avec `ProxyJump`. Le fichier
+`~/.ssh/config` complet et les erreurs courantes sont dans
+[Se connecter aux machines](Se-connecter-aux-machines) ; le chemin de chaque flux est expliqué
+dans [Réseau](Reseau).
 
 Les interfaces web, elles, sont relayées explicitement : Proxmox (`https://10.99.0.100:8006`) et
 les services de `services_web_admin` (Keycloak…), par `rasb` puis wg1.

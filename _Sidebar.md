@@ -3,6 +3,7 @@
 **Démarrer**
 - [Obtenir un accès](Obtenir-un-acces)
 - [Premiers pas sur rasb](Premiers-pas-sur-rasb)
+- [Se connecter aux machines](Se-connecter-aux-machines)
 - [Travailler au quotidien](Travailler-au-quotidien)
 - [Comprendre le dépôt](Comprendre-le-depot)
 
@@ -35,6 +36,7 @@
 - [Reveil PVE](Reveil-PVE)
 
 **Sécurité et droits**
+- [Réseau](Reseau)
 - [Gestion des droits](Gestion-des-droits)
 - [Secrets et vault](Secrets-et-vault)
 - [Tunnel d'administration](Tunnel-d-administration)

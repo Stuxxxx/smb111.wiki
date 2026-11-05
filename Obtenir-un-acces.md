@@ -99,6 +99,9 @@ sudo -n true && echo "sudo OK"
 Ton compte n'a **pas** de mot de passe : la connexion se fait uniquement par clé, et `sudo`
 fonctionne sans mot de passe pour le groupe `admins`.
 
+Pour joindre les autres machines (`pve`, `fw`, `idp`…) depuis ton PC, par le VPN et le rebond
+par `rasb`, voir [Se connecter aux machines](Se-connecter-aux-machines).
+
 ## Étape 7 — La suite : [Premiers pas sur rasb](Premiers-pas-sur-rasb)
 
 Une fois connecté, tu travailles **depuis `rasb`**, pas depuis ton PC : c'est là que se

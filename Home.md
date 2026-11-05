@@ -13,6 +13,7 @@ Choisis ton point de départ :
 | administrateur, je veux comprendre le code | [Comprendre le dépôt](Comprendre-le-depot) |
 | administrateur, je modifie quelque chose | [Travailler au quotidien](Travailler-au-quotidien) |
 | je reconstruis le SI de zéro | [Première installation](Premiere-installation) |
+| je veux comprendre le réseau ou me connecter à une machine | [Réseau](Reseau), puis [Se connecter aux machines](Se-connecter-aux-machines) |
 | je cherche une procédure précise | le tableau ci-dessous |
 
 ## Démarrer
@@ -21,6 +22,7 @@ Choisis ton point de départ :
 |---|---|
 | [Obtenir un accès](Obtenir-un-acces) | de zéro à la première connexion sur `rasb` : collaborateur GitHub, clé SSH, PR d'accès |
 | [Premiers pas sur rasb](Premiers-pas-sur-rasb) | clé GitHub sur `rasb`, ton propre clone, vérifications |
+| [Se connecter aux machines](Se-connecter-aux-machines) | `~/.ssh/config` et rebond par `rasb`, connexion depuis `rasb`, erreurs SSH courantes |
 | [Travailler au quotidien](Travailler-au-quotidien) | branches, simulation, application, PR, conflits, nommage |
 | [Comprendre le dépôt](Comprendre-le-depot) | Ansible expliqué avec les vrais fichiers du dépôt |
 
@@ -51,6 +53,7 @@ Choisis ton point de départ :
 
 | Page | Contenu |
 |---|---|
+| [Réseau](Reseau) | réseaux, adresses, VPN wg0 et wg1, DNS, pare-feu et matrice des flux |
 | [Gestion des droits](Gestion-des-droits) | qui peut faire quoi, ajout, retrait et révocation d'un admin |
 | [Secrets et vault](Secrets-et-vault) | le coffre chiffré, sa clé, l'amorçage |
 | [Tunnel d'administration](Tunnel-d-administration) | wg0 et wg1 : VPN des admins, bastion, ajout d'un poste |

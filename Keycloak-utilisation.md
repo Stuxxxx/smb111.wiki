@@ -71,6 +71,9 @@ Host idp
 
 Le point à la fin de `config.` empêche le Bloc-notes d'ajouter `.txt`. Ensuite : `ssh idp`.
 
+Le fichier complet, pour toutes les machines, est dans
+[Se connecter aux machines](Se-connecter-aux-machines).
+
 ---
 
 ## 3. Gérer les comptes
